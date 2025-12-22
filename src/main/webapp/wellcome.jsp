@@ -12,6 +12,25 @@
 <body>
 
     <h1>Resumen de factura: </h1>
-
+    <table>
+        <tr>
+            <td class="evenRow">
+                <s:text name="form.subject.message"/>
+                <s:textfield id="subject" name="invoiceBean.subject" readonly="true" theme="simple"/>
+            </td>
+        </tr>
+        <tr>
+            <td class="evenRow">
+                <s:text name="form.fromDate.message"/>
+                <sx:datetimepicker id="dateFrom" name="invoiceBean.dateFrom" disabled="true"/>
+            </td>
+        </tr>
+        <tr>
+            <td class="evenRow">
+                <s:text name="form.toDate.message"/>
+                <sx:datetimepicker id="dateTo" name="invoiceBean.dateTo" disabled="true" />
+            </td>
+        </tr>
+    </table>
 </body>
 </html>
