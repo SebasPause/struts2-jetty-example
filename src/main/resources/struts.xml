@@ -10,13 +10,21 @@
 
     <package name="org.demo.actions" namespace="/" extends="struts-default">
 
-        <action name="registry" class="org.demo.actions.RegistryAction" method="execute">
+        <action name="inicio" class="org.demo.actions.InicioAction" method="execute">
+            <result name="success">inicio.jsp</result>
+        </action>
+
+        <action name="findAlumno" class="org.demo.actions.AlumnosAction" method="findAlumno">
+            <result name="success">wellcome.jsp</result>
+            <result name="input">inicio.jsp</result>
+        </action>
+
+        <action name="goRegistryForm" class="org.demo.actions.AlumnosAction" method="execute">
             <result name="success">registryForm.jsp</result>
         </action>
 
-        <action name="invoice" class="org.demo.actions.InvoiceAction" method="execute">
-            <result name="success">wellcome.jsp</result>
-            <param name="invoiceBean"  />
+        <action name="altaAlumno" class="org.demo.actions.AlumnosAction" method="altaAlumno">
+            <result name="success">inicio.jsp</result>
             <result name="input">registryForm.jsp</result>
         </action>
 

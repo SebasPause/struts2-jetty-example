@@ -11,26 +11,73 @@
 
 <body>
 
-    <h1>Resumen de factura: </h1>
+    <h1>Alumno: </h1>
     <table>
         <tr>
             <td class="evenRow">
-                <s:text name="form.subject.message"/>
-                <s:textfield id="subject" name="invoiceBean.subject" readonly="true" theme="simple"/>
+                <s:text name="form.dni.message"/>
+                <s:textfield id="DNI" name="alumnoBean.DNI" readonly="true" theme="simple"/>
+            </td>
+        </tr>
+        <tr>
+                <td class="evenRow">
+                  <s:text name="form.nombre.message"/>
+                  <s:textfield id="nombre" name="alumnoBean.nombre" readonly="true" theme="simple"/>
+                </td>
+          </tr>
+          <tr>
+                <td class="evenRow">
+                  <s:text name="form.apellido1.message"/>
+                  <s:textfield id="apellido1" name="alumnoBean.apellido1" readonly="true" theme="simple"/>
+                </td>
+          </tr>
+          <tr>
+                <td class="evenRow">
+                  <s:text name="form.apellido2.message"/>
+                  <s:textfield id="apellido2" name="alumnoBean.apellido2" readonly="true" theme="simple"/>
+                </td>
+          </tr>
+          <tr>
+                <td class="evenRow">
+                  <s:text name="form.email.message"/>
+                  <s:textfield id="email" name="alumnoBean.email" readonly="true" theme="simple"/>
+                </td>
+          </tr>
+          <tr>
+                <td class="evenRow">
+                  <s:text name="form.telefono.message"/>
+                  <s:textfield  id="telefono" name="alumnoBean.telefono" type="number" min="0" readonly="true" theme="simple"/>
+                </td>
+          </tr>
+        <tr>
+            <td class="evenRow">
+                <s:text name="form.direccion.message"/>
+                <s:textfield id="direccion" name="alumnoBean.direccion" readonly="true" theme="simple"/>
             </td>
         </tr>
         <tr>
             <td class="evenRow">
-                <s:text name="form.fromDate.message"/>
-                <sx:datetimepicker id="dateFrom" name="invoiceBean.dateFrom" disabled="true"/>
+                <s:text name="form.edad.message"/>
+                <s:textfield  id="edad" name="alumnoBean.edad" type="number" min="0" readonly="true" theme="simple"/>
             </td>
         </tr>
         <tr>
             <td class="evenRow">
-                <s:text name="form.toDate.message"/>
-                <sx:datetimepicker id="dateTo" name="invoiceBean.dateTo" disabled="true" />
+                <s:text name="form.fechaNacimiento.message"/>
+                <sx:datetimepicker id="fechaNacimiento" name="alumnoBean.fechaNacimiento" disabled="true" />
             </td>
         </tr>
+        <tr>
+            <td class="evenRow">
+                <s:text name="form.fechaRegistro.message"/>
+                <sx:datetimepicker id="fechaRegistro" name="alumnoBean.fechaRegistro" disabled="true" />
+            </td>
+        </tr>
+        <tr>
+            <td class="evenRow">
+                <input type="button" value="Volver"
+                       onclick="window.location.href='inicio.action'" />
+            </td>
     </table>
 </body>
 </html>
